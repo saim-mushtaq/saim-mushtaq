@@ -1,16 +1,26 @@
-## Hi there 👋
+# Muhammad Saim Mushtaq
 
-<!--
-**saimmushtaq0007-ctrl/saimmushtaq0007-ctrl** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+BS Artificial Intelligence student at Air University, Islamabad, and a freelance web developer.
 
-Here are some ideas to get you started:
+I build clean, responsive websites for businesses and I am learning artificial intelligence, machine learning, and modern web development through my degree and personal projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I work with
+
+- HTML, CSS, and JavaScript
+- Responsive website design
+- Python
+- Artificial intelligence and machine learning fundamentals
+- Git and GitHub
+
+## Currently
+
+- Studying BS Artificial Intelligence at Air University
+- Building portfolio and client website projects
+- Practising problem solving and software development
+
+## Contact
+
+- Location: Islamabad, Pakistan
+- University email: 2501082@students.au.edu.pk
+
+Open to learning opportunities, collaborations, and website projects.
