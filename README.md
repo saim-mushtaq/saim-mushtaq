@@ -1,26 +1,25 @@
-# Muhammad Saim Mushtaq
+# Hi, I'm Muhammad Saim Mushtaq
 
-BS Artificial Intelligence student at Air University, Islamabad, and a freelance web developer.
+I'm a BS Artificial Intelligence student at Air University, Islamabad.
 
-I build clean, responsive websites for businesses and I am learning artificial intelligence, machine learning, and modern web development through my degree and personal projects.
+I'm learning artificial intelligence, Python, and web development. I use GitHub to save my university projects, practice coding, and keep track of what I'm learning.
 
-## What I work with
+## Things I'm learning
 
-- HTML, CSS, and JavaScript
-- Responsive website design
 - Python
-- Artificial intelligence and machine learning fundamentals
+- HTML, CSS, and JavaScript
+- Artificial intelligence and machine learning basics
 - Git and GitHub
 
-## Currently
+## My projects
 
-- Studying BS Artificial Intelligence at Air University
-- Building portfolio and client website projects
-- Practising problem solving and software development
+- University assignments and course projects
+- Small web development projects
+- Practice programs while learning new concepts
 
 ## Contact
 
-- Location: Islamabad, Pakistan
-- University email: 2501082@students.au.edu.pk
+- Islamabad, Pakistan
+- 2501082@students.au.edu.pk
 
-Open to learning opportunities, collaborations, and website projects.
+Still learning, one project at a time.
