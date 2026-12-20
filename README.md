@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="profile.svg" alt="Saim Mushtaq GitHub profile" width="900" />
+  <img src="profile-terminal.svg" alt="Saim Mushtaq GitHub profile" width="900" />
 </p>
 
 # Hi, I'm Muhammad Saim Mushtaq
